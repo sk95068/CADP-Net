@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated manuscript."
+title: "CADP-Net: Modeling Anatomical Disagreement and Analyzing Uncertainty Propagation in Multi-Annotator Segmentation"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Kuiry
+    given-names: Somenath
+  - family-names: Das
+    given-names: Alaka
+  - family-names: Nasipuri
+    given-names: Mita
+  - family-names: Das
+    given-names: Nibaran
